@@ -220,6 +220,8 @@ docker compose down -v
 
 ## Security note
 
+This is a demo stack that runs on generated sample transactions only. The login screen uses demo credentials (`admin` / `admin`) and the database passwords in `docker-compose.yml` are local defaults; change them before any real use.
+
 For local development, Elasticsearch security is disabled. Do not use these settings in production. If enabling security:
 - Turn on xpack.security in ES and Kibana, set passwords, configure Logstash output with credentials, and configure the backend’s ELASTIC_URL with auth.
 
